@@ -1,0 +1,73 @@
+PROJECT DETAILS :
+
+1. Project Title  
+Restaurant Management System using Python 
+
+2. Problem Statement 
+To design and implement a simple Restaurant Management System that allows users to view the 
+menu, place an order, and calculate the total bill using Python. 
+
+3. Objective 
+•  To create a basic restaurant ordering system 
+•  To understand Python functions and conditional statements 
+•  To calculate the total bill for selected food items 
+•  To improve logical thinking using Python programming 
+
+4. Tools Used 
+•  Python 3 
+•  VS Code / IDLE 
+•  Basic HTML (for simple webpage interface – optional) 
+
+5. Description 
+This project implements a simple Restaurant Management System using Python. 
+The program displays a menu with food items and prices. The user can select the items they 
+want to order. The program then calculates the total bill based on the selected items and 
+displays it to the user. 
+
+6. Algorithm 
+•  Start the program 
+•  Display restaurant menu 
+•  Ask the user to choose food items 
+•  Add the selected item price to total bill 
+•  Ask if the user wants to order more items 
+•  Repeat until user finishes ordering 
+•  Display the total bill 
+•  End the program 
+
+7.Program (Python Code) 
+
+menu = { 
+"Pizza": 150, 
+"Burger": 80, 
+"Pasta": 120, 
+"Sandwich": 70, 
+"Coffee": 50 
+} 
+total_bill = 0 
+print("Welcome to Python Restaurant") 
+print("------ MENU ------") 
+for item, price in menu.items(): 
+print(item, ":", price) 
+while True: 
+order = input("\nEnter the item you want to order: ") 
+if order in menu: 
+total_bill += menu[order] 
+print(order, "added to your order.") 
+else: 
+print("Item not available") 
+more = input("Do you want to order more items? (yes/no): ") 
+if more.lower() == "no": 
+break 
+print("\nYour Total Bill =", total_bill) 
+print("Thank you! Visit Again"
+
+9. Result 
+The Restaurant Management System was successfully developed using Python. 
+The program displays the menu, accepts customer orders, and calculates the total bill 
+correctly.
+
+10. Conclusion 
+This project demonstrates a simple Restaurant Management System using Python. 
+It helps in understanding basic programming concepts like loops, conditional statements, and 
+dictionaries. The system allows users to order food items and automatically calculates the 
+total bill.
